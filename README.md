@@ -76,7 +76,7 @@
 
 <div style="background-color: #ebf5fb; border-left: 4px solid #2980b9; padding: 15px; margin: 15px 0; border-radius: 4px;">
   <p style="margin: 0; color: #2471a3; font-weight: bold;">
-    💡 Insight Estratégico: O terceiro chamado de suporte é a última oportunidade de retenção ativa antes do cliente atingir o limite de tolerância (4º chamado).
+    💡 Insight Estratégico: O terceiro chamado de suporte é a última oportunidade de retenção activa antes do cliente atingir o limite de tolerância (4º chamado).
   </p>
 </div>
 
@@ -111,8 +111,4 @@
 <div align="center">
   <p>Desenvolvido por <strong>Letícia Mirela dos Santos Moreira</strong></p>
   <p><i>Exploratory Data Analyst | Portfólio de Projetos</i></p>
-  
-  <a href="https://github.com/seu-usuario-aqui">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
 </div>
